@@ -1,28 +1,18 @@
- <div align="center">
-
 # 👋 Hey there! I'm Valentin
 
 ### 💻 Software Developer | 🎓 Epitech Student | 🚀 Tech Enthusiast
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Software+Developer;Epitech+Student;FiveM+Developer;Full-Stack+Development+Enthusiast)](https://git.io/typing-svg)
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
 Welcome to my GitHub profile! I'm a **1st-year Bachelor's student at Epitech**, passionate about **software engineering, web development, and game scripting**.
+
+
 
 I've been developing on **FiveM for over 3 years**, gaining hands-on experience in **Lua scripting, server development, and building custom systems**.
 
+
+
 Today, I'm expanding my skills in **React, TypeScript, and full-stack development**, constantly learning and challenging myself with new projects.
 
-<div align="center">
-
 > 🚀 **Building the Future, One Line at a Time.**
-
-</div>
 
 ---
 
@@ -30,50 +20,15 @@ Today, I'm expanding my skills in **React, TypeScript, and full-stack developmen
 
 ### 🌐 Frontend Development
 
-<div align="left">
-
-[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-
-</div>
+[React](https://camo.githubusercontent.com/18b65cd41e13228e81536f4800e2189e9c79e1c0ffeff2a5c6db68383b428fec/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f52656163742d3230323332413f7374796c653d666f722d7468652d6261646765266c6f676f3d7265616374266c6f676f436f6c6f723d363144414642) [TypeScript](https://camo.githubusercontent.com/23cb08c81f5d3f93e184845e2b1439c8bceed84e11373aef833c10ea32e704a1/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f547970655363726970742d3331373843363f7374796c653d666f722d7468652d6261646765266c6f676f3d74797065736372697074266c6f676f436f6c6f723d7768697465) [HTML5](https://camo.githubusercontent.com/2dc6ec836f175d76bf669ce6506a1e39e4f950e51d4c8a202cd9879949598fca/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f48544d4c352d4533344632363f7374796c653d666f722d7468652d6261646765266c6f676f3d68746d6c35266c6f676f436f6c6f723d7768697465) [CSS3](https://camo.githubusercontent.com/f5d9b6006f8b2a13eb0851d6eda3bdf67d946a1f7714f8e6212885e021a57448/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f435353332d3135373242363f7374796c653d666f722d7468652d6261646765266c6f676f3d63737333266c6f676f436f6c6f723d7768697465)
 
 ### ⚙️ Backend & Game Development
 
-<div align="left">
-
-[![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
-[![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)](https://expressjs.com/)
-[![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)](https://www.lua.org/)
-
-</div>
+[Node.js](https://camo.githubusercontent.com/19040df62ab8eb3096c528c11a146e0f82e3da529f3baf2bbecf9ae75a09e6b1/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4e6f64652e6a732d3333393933333f7374796c653d666f722d7468652d6261646765266c6f676f3d6e6f6465646f746a73266c6f676f436f6c6f723d7768697465) [Express](https://camo.githubusercontent.com/2cc07780e087f35f808b591eb884963577535656a60f89d30f1f0603ac7dcbfb/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f457870726573732d3030303030303f7374796c653d666f722d7468652d6261646765266c6f676f3d65787072657373266c6f676f436f6c6f723d7768697465) [Lua](https://camo.githubusercontent.com/b4ce82969899a03f0e9fbcde3e4507ea5e822280e0e534ea6bb3c21d78bbca65/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4c75612d3243324437323f7374796c653d666f722d7468652d6261646765266c6f676f3d6c7561266c6f676f436f6c6f723d7768697465)
 
 ### 🔧 Tools & Environment
 
-<div align="left">
-
-[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/)
-[![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)](https://code.visualstudio.com/)
-
-</div>
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=FFFFFF&rank_icon=github"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF"/>
-
-<br/>
-
-<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF"/>
-
-</div>
+[Git](https://camo.githubusercontent.com/3e51c85dc55f98accfd46fb8fc8cd58a787293a618141a5ea40c5deb84e68537/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4769742d4630353033323f7374796c653d666f722d7468652d6261646765266c6f676f3d676974266c6f676f436f6c6f723d7768697465) [GitHub](https://camo.githubusercontent.com/05b1974525ef6a8a09da68f9d7f67cda59ac3713cecd7cd73b8af26b4b07acf5/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4769744875622d3138313731373f7374796c653d666f722d7468652d6261646765266c6f676f3d676974687562266c6f676f436f6c6f723d7768697465) [VS Code](https://camo.githubusercontent.com/579c1832a4a6936acda22b2ebae6f61bfa96b848cdd2e597dde7928f2630552e/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f56535f436f64652d3030374143433f7374796c653d666f722d7468652d6261646765266c6f676f3d76697375616c73747564696f636f6465266c6f676f436f6c6f723d7768697465)
 
 ---
 
@@ -86,18 +41,14 @@ Today, I'm expanding my skills in **React, TypeScript, and full-stack developmen
 
 ---
 
-## 💬 A Little More About Me
+### 💬 A Little More About Me
 
-<div align="center">
+**Code. Learn. Build. Repeat.**
 
-### **Code. Learn. Build. Repeat.**
 
-<br/>
 
 **Thanks for visiting my profile!** 🚀
 
-<br/>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=00D9FF&label=PROFILE+VIEWS"/>
 
-</div>
+tiens mon readme, en te servant de tout ce que tu ma donné fais en 1 profesionnel et hyper moderne qui tape a l'oeil, par contre ne modifie lpas le texte hein
